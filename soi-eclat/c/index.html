@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Soi Éclat — клиника естественной эстетики · концепция «Ритуал»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<style>
+:root{--bg:#1E1D1B;--bg2:#262421;--iv:#F5F0E8;--mut:rgba(245,240,232,.6);--gold:#C9A86A;--gold3:#E2C892;--blush:#E8D3C8;--line:rgba(245,240,232,.12);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--iv);font:300 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}
+.w{width:min(1260px,100% - 40px);margin:0 auto}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;line-height:1}
+h2{font-size:clamp(40px,5.6vw,84px)}
+h1 em,h2 em{font-style:italic;color:var(--gold3)}
+.ey{font:500 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 32px;border:1px solid var(--gold);color:var(--iv);text-decoration:none;font:400 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;background:transparent;cursor:pointer;position:relative;overflow:hidden;transition:color .5s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .6s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.btn:hover{color:var(--bg)}.btn:hover::before{transform:scaleX(1);transform-origin:left}
+.btn{isolation:isolate}
+.btn--f{background:var(--gold);color:var(--bg)}
+.demo{position:fixed;left:12px;bottom:12px;z-index:60;background:var(--gold);color:var(--bg);font:500 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:999px}
+.warn{border-block:1px solid var(--line);text-align:center;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:12px 16px;color:var(--iv);background:#151412}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hdr{position:fixed;inset:0 0 auto;z-index:50;mix-blend-mode:normal;transition:background .5s}
+.hdr.sc{background:rgba(30,29,27,.85);backdrop-filter:blur(12px)}
+.hdr .w{display:flex;align-items:center;justify-content:space-between;height:80px}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{display:block;font:300 24px var(--serif);letter-spacing:.32em;padding-left:.32em}
+.logo small{display:block;font:400 9px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+.hdr nav{display:flex;gap:28px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}.hdr nav a{text-decoration:none;opacity:.7}.hdr nav a:hover{opacity:1}
+@media(max-width:900px){.hdr nav{display:none}.hdr .w{justify-content:space-between}}
+/* hero */
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 30%;filter:brightness(.62) saturate(.85);transform:scale(1.15);animation:zoom 2.8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes zoom{to{transform:scale(1.02)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 0%,rgba(30,29,27,.2) 45%,rgba(30,29,27,.4) 100%)}
+.arch{position:absolute;left:50%;top:50%;width:min(44vw,460px);aspect-ratio:3/4.4;transform:translate(-50%,-56%);border:1px solid rgba(226,200,146,.55);border-radius:999px 999px 0 0;z-index:1;pointer-events:none}
+.arch::before{content:"";position:absolute;inset:14px;border:1px solid rgba(226,200,146,.2);border-radius:inherit}
+.arch i{position:absolute;left:50%;top:-11px;width:22px;height:22px;transform:translateX(-50%);background:var(--gold3);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{transform:translateX(-50%) scale(.6) rotate(45deg);opacity:.6}}
+.arch svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.arch path{stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 3s .3s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .w{position:relative;z-index:2;padding-bottom:clamp(40px,7vh,80px);text-align:center}
+.hero h1{font-size:clamp(50px,9vw,150px);letter-spacing:-.01em}
+.hero p{max-width:46ch;margin:22px auto 34px;color:rgba(245,240,232,.8);font-size:clamp(15px,1.3vw,18px)}
+.hero .ey{display:block;margin-bottom:22px}
+/* манифест — построчное проявление */
+.sec{padding:clamp(90px,12vw,180px) 0}
+.reveal{font:300 clamp(30px,4.4vw,64px)/1.16 var(--serif);max-width:20ch}
+.reveal span{color:rgba(245,240,232,.16);transition:color .6s}
+.reveal span.on{color:var(--iv)}
+.reveal span.g.on{color:var(--gold3);font-style:italic}
+/* горизонтальный путь */
+.hz{position:relative;height:420vh}
+.hz__pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hz__top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.hz__bar{height:1px;background:var(--line);position:relative;width:min(320px,40vw)}
+.hz__bar i{position:absolute;left:0;top:-1px;height:3px;background:var(--gold);width:0}
+.track{display:flex;gap:clamp(20px,3vw,40px);padding-left:max(20px,(100vw - 1260px)/2);will-change:transform}
+.step{flex:0 0 min(78vw,440px);background:var(--bg2);border:1px solid var(--line);padding:38px 34px;min-height:min(56vh,460px);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.step b{font:italic 300 120px/.8 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(201,168,106,.6)}
+.step h3{font-size:44px;margin:auto 0 14px}.step p{margin:0;color:var(--mut);font-size:15px}
+.step--img{padding:0;flex-basis:min(78vw,520px)}
+.step--img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.75)}
+.step--img span{position:absolute;left:30px;bottom:30px;right:30px;font:italic 300 32px/1.15 var(--serif)}
+/* процедуры-список с наведением */
+.plist{border-top:1px solid var(--line);margin-top:60px;position:relative}
+.prc{display:grid;grid-template-columns:60px minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .5s}
+.prc:hover{padding-left:16px}
+.prc .n{font:italic 300 20px var(--serif);color:var(--gold)}
+.prc h3{font-size:clamp(30px,3.4vw,50px);transition:color .4s}.prc:hover h3{color:var(--gold3)}
+.prc p{margin:0;color:var(--mut);font-size:14.5px}.prc p small{display:block;margin-top:8px;color:#d9a99a;font-size:12.5px}
+.float{position:fixed;width:260px;aspect-ratio:4/5;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .4s,transform .4s;overflow:hidden;border-radius:140px 140px 0 0}
+.float img{width:100%;height:100%;object-fit:cover}
+.float.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+@media(max-width:800px){.prc{grid-template-columns:40px 1fr}.prc p{grid-column:2}.float{display:none}}
+/* квиз */
+.quiz{background:var(--iv);color:#2B2B2B;padding:clamp(34px,6vw,80px);position:relative;overflow:hidden}
+.quiz .ey{color:#A8874A}
+.quiz h2 em{color:#A8874A}
+.qstep{display:none;margin-top:36px}.qstep.on{display:block;animation:fade .6s}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}}
+.qstep h3{font-size:clamp(26px,2.6vw,38px);margin-bottom:24px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.opts button{min-height:64px;border:1px solid rgba(43,43,43,.2);background:#fff;font:400 15px var(--sans);text-align:left;padding:14px 20px;cursor:pointer;transition:border-color .3s,background .3s}
+.opts button:hover{border-color:#A8874A;background:#FBF7EF}
+.qprog{display:flex;gap:6px;margin-top:30px}.qprog i{height:2px;flex:1;background:rgba(43,43,43,.12)}.qprog i.on{background:#A8874A}
+.qres p{max-width:56ch;color:#4a453f}
+.qres .btn{color:#2B2B2B;border-color:#2B2B2B}.qres .btn:hover{color:var(--iv)}.qres .btn::before{background:#2B2B2B}
+.qnote{font-size:12px;color:#7a746c;margin-top:24px}
+/* врач + документы */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.split img{aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 0 0;width:100%}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:50px}
+.docs a{background:var(--bg);padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:150px;transition:background .4s}
+.docs a:hover{background:var(--bg2)}.docs b{font:400 24px var(--serif)}.docs span{font-size:13px;color:var(--mut)}
+/* запись */
+.book{text-align:center;position:relative;overflow:hidden}
+.book img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22}
+.book .w{position:relative}
+.form{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:760px;margin:40px auto 0}
+.form input{flex:1 1 220px;min-height:56px;background:transparent;border:0;border-bottom:1px solid rgba(245,240,232,.4);color:var(--iv);font:inherit;padding:0 4px}
+.form input::placeholder{color:var(--mut)}
+.form label{flex:1 1 100%;font-size:12px;color:var(--mut);display:flex;gap:10px;justify-content:center;align-items:flex-start;text-align:left}
+.ftr{padding:60px 0 110px;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
+.ftr .g{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+.legal{margin-top:30px;font-size:12px;opacity:.8}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.reveal span{color:var(--iv)}.hz{height:auto}.hz__pin{position:static;height:auto;padding:60px 0}.track{overflow-x:auto}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="demo">Демо-концепт · «Ритуал»</div>
+<header class="hdr" id="hdr"><div class="w">
+  <nav><a href="#path">Путь</a><a href="#proc">Процедуры</a></nav>
+  <a class="logo" href="#top"><b>SOI ÉCLAT</b><small>суа экла</small></a>
+  <nav><a href="#quiz">С чего начать</a><a href="#book">Запись</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <img src="../img/hero.webp" alt="Естественная красота" fetchpriority="high">
+  <div class="arch" aria-hidden="true"><svg viewBox="0 0 100 146" preserveAspectRatio="none"><path d="M0.5 146 V50 A49.5 49.5 0 0 1 99.5 50 V146" fill="none" stroke="#E2C892" stroke-width=".3" vector-effect="non-scaling-stroke"/></svg><i></i></div>
+  <div class="w">
+    <span class="ey">Клиника красоты и здоровья · Саратов</span>
+    <h1>Сияние — <em>изнутри</em></h1>
+    <p>Клиника естественной эстетики. Ваш ритуал заботы о коже начинается с разговора с врачом.</p>
+    <a class="btn btn--f" href="#quiz">Подобрать первый шаг</a>
+  </div>
+</section>
+<div class="warn">Имеются противопоказания. Необходима консультация специалиста</div>
+
+<section class="sec"><div class="w">
+  <p class="ey rv" style="margin-bottom:40px">Манифест</p>
+  <p class="reveal" id="mani">Мы не стираем возраст и не меняем лицо. Мы возвращаем коже <span class="g">здоровье</span> и <span class="g">свет</span> — тот, что был в ней всегда.</p>
+</div></section>
+
+<section class="hz" id="path"><div class="hz__pin">
+  <div class="w hz__top"><div><span class="ey">Путь пациента</span><h2 style="margin-top:18px">Ритуал <em>в&nbsp;пять</em> шагов</h2></div><div class="hz__bar"><i id="bar"></i></div></div>
+  <div class="track" id="track">
+    <div class="step"><b>01</b><h3>Знакомство</h3><p>Неспешная консультация: цели, образ жизни, история здоровья.</p></div>
+    <div class="step step--img"><img src="../img/interior.webp" alt="Кабинет" loading="lazy"><span>Пространство, где не торопят</span></div>
+    <div class="step"><b>02</b><h3>Диагностика</h3><p>Врач оценивает кожу и исключает противопоказания.</p></div>
+    <div class="step"><b>03</b><h3>Ваш протокол</h3><p>План процедур и смета — заранее, без навязанных услуг.</p></div>
+    <div class="step step--img"><img src="../img/drop.webp" alt="Капля сыворотки" loading="lazy"><span>Только зарегистрированные препараты</span></div>
+    <div class="step"><b>04</b><h3>Процедуры</h3><p>Деликатно, в комфортном темпе, только врач.</p></div>
+    <div class="step"><b>05</b><h3>Поддержка</h3><p>Домашний уход, контроль, профилактика — чтобы свет держался.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="proc"><div class="w">
+  <span class="ey rv">Направления</span>
+  <h2 class="rv" style="margin-top:20px">Что мы <em>делаем</em></h2>
+  <div class="plist" id="plist">
+    <div class="prc rv" data-img="../img/drop.webp"><span class="n">i.</span><h3>Биоревитализация</h3><p>Увлажнение и плотность кожи препаратами на основе гиалуроновой кислоты. 30–45 минут, 1–3 дня восстановления.<small>Противопоказания: беременность, лактация, воспаления в зоне процедуры</small></p></div>
+    <div class="prc rv" data-img="../img/portrait.webp"><span class="n">ii.</span><h3>Деликатная ботулинотерапия</h3><p>Микродозы для смягчения мимики без «маски». 15–20 минут.<small>Противопоказания: беременность, лактация, миастения</small></p></div>
+    <div class="prc rv" data-img="../img/still.webp"><span class="n">iii.</span><h3>Лечение акне</h3><p>Работа с причиной воспалений: диагностика, терапия, уход. Курс по плану врача.<small>Противопоказания определяет врач</small></p></div>
+    <div class="prc rv" data-img="../img/silk.webp"><span class="n">iv.</span><h3>Skin Fitness 25+</h3><p>Программы профилактики, чтобы кожа дольше оставалась сияющей. 45–60 минут.<small>Противопоказания определяет врач</small></p></div>
+  </div>
+</div></section>
+<div class="float" id="float"><img alt="" id="floatimg"></div>
+
+<section class="sec" id="quiz" style="padding-top:0"><div class="w">
+  <div class="quiz rv">
+    <span class="ey">С чего начать</span>
+    <h2 style="margin-top:18px">Три вопроса — <em>и&nbsp;первый шаг</em></h2>
+    <div class="qstep on" data-q="0"><h3>Что вас волнует больше всего?</h3><div class="opts"><button data-v="a">Воспаления, акне, неровный тон</button><button data-v="b">Сухость, тусклость, потеря упругости</button><button data-v="c">Мимические морщины</button><button data-v="d">Хочу профилактику</button></div></div>
+    <div class="qstep" data-q="1"><h3>Делали ли вы раньше косметологические процедуры?</h3><div class="opts"><button>Нет, впервые</button><button>Да, уходовые</button><button>Да, инъекционные</button></div></div>
+    <div class="qstep" data-q="2"><h3>Какой результат для вас важнее?</h3><div class="opts"><button>Чтобы никто не заметил «процедур»</button><button>Здоровая кожа надолго</button><button>Быстро к событию</button></div></div>
+    <div class="qstep qres" data-q="3"><h3 id="qtitle"></h3><p id="qtext"></p><p style="margin-top:26px"><a class="btn" href="#book">Записаться на консультацию</a></p></div>
+    <div class="qprog"><i class="on"></i><i></i><i></i></div>
+    <p class="qnote">Квиз не ставит диагноз и не заменяет приём врача. Ответы не сохраняются.</p>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w split">
+  <img class="rv" src="../img/doctor.webp" alt="Врач-косметолог" loading="lazy">
+  <div>
+    <span class="ey rv">Врачи</span>
+    <h2 class="rv" style="margin:20px 0 24px">Руки, которым <em>доверяют</em></h2>
+    <p class="rv" style="color:var(--mut)">Врач-косметолог <b style="color:var(--iv);font-weight:400">Имя Фамилия</b> — медицинское образование, ординатура по дерматовенерологии, переподготовка по косметологии, действующая аккредитация, стаж __ лет.</p>
+    <p class="rv" style="font-size:12px;color:var(--gold);letter-spacing:.2em;text-transform:uppercase">Пример заполнения · фото-иллюстрация</p>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0;background:#151412" id="docs"><div class="w" style="padding-top:clamp(70px,9vw,130px)">
+  <span class="ey rv">Прозрачность</span>
+  <h2 class="rv" style="margin-top:20px">Мы — <em>медицинская</em> организация</h2>
+  <div class="docs rv">
+    <a href="#"><b>Лицензия</b><span>№ Л041-…, Минздрав Саратовской обл. · проверить в реестре</span></a>
+    <a href="#"><b>О клинике</b><span>ООО «…», ОГРН, ИНН, адрес</span></a>
+    <a href="#"><b>Прайс-лист</b><span>Все платные медицинские услуги</span></a>
+    <a href="#"><b>Договор и правила</b><span>Договор, правила, согласия</span></a>
+    <a href="#"><b>Контролирующие органы</b><span>Минздрав, Росздравнадзор, Роспотребнадзор</span></a>
+  </div>
+</div></section>
+
+<section class="sec book" id="book"><img src="../img/silk.webp" alt="" loading="lazy"><div class="w">
+  <span class="ey rv">Запись</span>
+  <h2 class="rv" style="margin-top:20px">Начните с <em>консультации</em></h2>
+  <form class="form rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Спасибо — перезвоним';">
+    <input required placeholder="Имя" aria-label="Имя"><input required type="tel" placeholder="Телефон" aria-label="Телефон">
+    <button class="btn btn--f">Записаться</button>
+    <label><input type="checkbox" required> Даю согласие на обработку персональных данных и принимаю политику конфиденциальности</label>
+  </form>
+</div></section>
+</main>
+<div class="warn">Имеются противопоказания. Необходима консультация специалиста</div>
+<footer class="ftr"><div class="w">
+  <div class="g"><a class="logo" href="#top" style="text-align:left"><b style="padding-left:0">SOI ÉCLAT</b><small>клиника естественной эстетики</small></a><span>Саратов, адрес уточняется · +7 (___) ___-__-__</span><span><a href="#docs">Документы</a> · <a href="#">Политика конфиденциальности</a></span></div>
+  <p class="legal">ООО «…» · ОГРН … · Лицензия № … от … · Информация не является публичной офертой. Фото — иллюстрации. Сайт использует cookies и Яндекс Метрику.</p>
+</div></footer>
+
+<script>
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var hdr=document.getElementById('hdr');addEventListener('scroll',function(){hdr.classList.toggle('sc',scrollY>40)},{passive:true});
+  // манифест: слова загораются по мере прокрутки
+  var m=document.getElementById('mani'),h='';m.childNodes.forEach(function(n){if(n.nodeType===3)n.textContent.split(/(\s+)/).forEach(function(w){h+=/^\s*$/.test(w)?w:'<span>'+w+'</span>'});else h+='<span class="g">'+n.textContent+'</span>'});m.innerHTML=h;
+  var ws=m.querySelectorAll('span');
+  // горизонтальная лента
+  var hz=document.querySelector('.hz'),tr=document.getElementById('track'),bar=document.getElementById('bar');
+  function tick(){
+    var r=m.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.4)));
+    ws.forEach(function(s,i){s.classList.toggle('on',i/ws.length<p)});
+    if(!rm){var hr=hz.getBoundingClientRect(),q=Math.min(1,Math.max(0,-hr.top/(hr.height-innerHeight))),max=tr.scrollWidth-innerWidth+40;tr.style.transform='translateX('+(-q*Math.max(0,max))+'px)';bar.style.width=q*100+'%'}
+  }
+  addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+  if(rm)ws.forEach(function(s){s.classList.add('on')});
+  // картинка за курсором в списке процедур
+  var fl=document.getElementById('float'),fi=document.getElementById('floatimg');
+  document.querySelectorAll('.prc').forEach(function(p){p.addEventListener('pointerenter',function(){fi.src=p.dataset.img;fl.classList.add('on')});p.addEventListener('pointerleave',function(){fl.classList.remove('on')});p.addEventListener('pointermove',function(e){fl.style.left=e.clientX+'px';fl.style.top=e.clientY+'px'})});
+  // квиз
+  var R={a:['Начнём с диагностики кожи','При воспалениях важно найти причину. Врач осмотрит кожу, обсудит уход и при необходимости предложит протокол лечения акне.'],
+         b:['Начнём с консультации по увлажнению','Тусклость и сухость часто связаны с обезвоженностью дермы. Врач оценит кожу и расскажет, подходит ли вам биоревитализация.'],
+         c:['Начнём с разговора о мимике','Врач оценит мимику и противопоказания и расскажет о деликатной ботулинотерапии микродозами — без эффекта «маски».'],
+         d:['Начнём с программы профилактики','Skin Fitness 25+ — уход и процедуры, которые сохраняют ресурс кожи. Врач подберёт программу после консультации.']};
+  var steps=document.querySelectorAll('.qstep'),pr=document.querySelectorAll('.qprog i'),cur=0,first='d';
+  document.querySelectorAll('.qstep .opts button').forEach(function(b){b.addEventListener('click',function(){if(cur===0)first=b.dataset.v;steps[cur].classList.remove('on');cur++;steps[cur].classList.add('on');pr.forEach(function(x,i){x.classList.toggle('on',i<=Math.min(cur,2))});if(cur===3){document.getElementById('qtitle').textContent=R[first][0];document.getElementById('qtext').textContent=R[first][1]+' Окончательные рекомендации — только после очного приёма.'}})});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>

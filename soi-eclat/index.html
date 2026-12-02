@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Soi Éclat — концепции сайта и бренда · демо</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Manrope:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<style>
+:root{--iv:#F5F0E8;--gr:#2B2B2B;--mut:#6E675F;--gold:#C9A86A;--gold2:#A8874A;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--iv);color:var(--gr);font:400 16px/1.6 var(--sans);overflow-x:hidden}
+.w{width:min(1200px,100% - 40px);margin:0 auto;padding:clamp(50px,8vw,100px) 0}
+.ey{font:500 11px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+h1{font:300 clamp(46px,7vw,96px)/1 var(--serif);margin:18px 0 0}h1 em{font-style:italic;color:var(--gold2)}
+.lead{max-width:56ch;color:var(--mut);margin:22px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:56px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.c{position:relative;display:block;text-decoration:none;color:#fff;aspect-ratio:16/11;overflow:hidden;background:#222}
+.c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1);filter:brightness(.72)}
+.c:hover img{transform:scale(1.05)}
+.c div{position:absolute;left:0;right:0;bottom:0;padding:28px;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
+.c b{display:block;font:300 40px/1 var(--serif)}.c span{font-size:14px;opacity:.85}
+.c i{position:absolute;top:18px;left:18px;font:500 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;background:var(--gold);color:var(--gr);padding:6px 10px}
+.note{margin-top:40px;font-size:13px;color:var(--mut);max-width:70ch}
+</style>
+</head>
+<body>
+<div class="w">
+  <p class="ey">Soi Éclat · Саратов · демо-концепции</p>
+  <h1>Клиника естественной <em>эстетики</em></h1>
+  <p class="lead">Айдентика, витрины и три направления сайта. Все концепции соответствуют требованиям к сайтам медицинских организаций; тексты, цены и реквизиты — примеры для заполнения.</p>
+  <div class="grid">
+    <a class="c" href="brand.html"><img src="img/facade.webp" alt=""><i>Бренд</i><div><b>Айдентика и витрины</b><span>Логотип, монограмма, цвета, «Окна света»</span></div></a>
+    <a class="c" href="a/"><img src="img/hero.webp" alt=""><i>Концепция A · рекомендуем</i><div><b>«Свет»</b><span>Тихая роскошь, редакционный стиль, сияние за курсором</span></div></a>
+    <a class="c" href="b/"><img src="img/interior.webp" alt=""><i>Концепция B</i><div><b>«Наука кожи»</b><span>Интерактивный 3D-срез кожи, доказательный подход</span></div></a>
+    <a class="c" href="c/"><img src="img/silk.webp" alt=""><i>Концепция C</i><div><b>«Ритуал»</b><span>Тёмный графит и золото, путь пациента, квиз</span></div></a>
+  </div>
+  <p class="note">Демо-версия для обсуждения. Фотографии — иллюстрации, созданные нейросетью; в финальной версии — съёмка клиники и врачей. Имеются противопоказания, необходима консультация специалиста.</p>
+</div>
+</body>
+</html>
