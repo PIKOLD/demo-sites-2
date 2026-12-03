@@ -57,14 +57,41 @@ h3{font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;margi
 .door svg{position:relative;width:56%}
 .door .pl2{position:absolute;left:12%;right:12%;bottom:30%;background:var(--pearl);font:500 6px/1.5 var(--sans);color:#1E1D1B;padding:6px;text-align:center}
 .labels{display:grid;grid-template-columns:1fr 1fr .62fr 1fr;gap:10px;margin-top:12px;font-size:12px;color:var(--mut)}.labels b{display:block;color:var(--pearl);font-weight:500}
+.fz{container-type:inline-size}
+.fw{position:absolute;top:39.6%;height:35.2%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#2E2318;padding:0 1.5cqw 3cqw}
+.fw>*:not(.fst){mix-blend-mode:multiply}
+.fm{width:6.4cqw;height:6.4cqw;margin-bottom:1cqw;mix-blend-mode:normal!important;filter:drop-shadow(0 0 .5cqw rgba(255,230,170,.8))}
+.fn{font:italic 400 2.6cqw/1.05 var(--serif)}.fn span{color:#8A6630}
+.fs{font:600 .6cqw/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;font-style:normal;margin-top:.6cqw;opacity:.8}
+.fq{width:3.6cqw;height:3.6cqw;margin:.9cqw 0 .2cqw;background:conic-gradient(#1E1D1B 0 25%,#fff 0 50%,#1E1D1B 0 75%,#fff 0) 0 0/.9cqw .9cqw;border:.3cqw solid #fff;outline:.08cqw solid #1E1D1B;mix-blend-mode:normal!important}
+.fst{position:absolute;left:0;right:0;bottom:0;height:2.2cqw;display:flex;align-items:center;justify-content:center;background:#1E1D1B;color:#F4EFEA;font:600 .5cqw/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;font-style:normal;padding:0 .6cqw}
+.fd{position:absolute;left:63.5%;top:52%;width:8cqw;height:8cqw;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(30,29,27,.92) 0 60%,transparent 62%);color:#E2C892;filter:drop-shadow(0 0 1cqw rgba(226,200,146,.6))}
+.fd svg{width:100%;height:100%}
 .photo{margin-top:30px;position:relative}.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.photo span{position:absolute;left:12px;top:12px;background:rgba(30,29,27,.85);font:500 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px}
+.photo>span{position:absolute;left:12px;top:12px;background:rgba(30,29,27,.85);font:500 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px}
 .card{aspect-ratio:85/55;width:100%;max-width:330px;background:#141312;box-shadow:0 24px 50px -20px rgba(0,0,0,.8);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1px solid rgba(201,168,106,.25)}
 .card.pl{background:var(--pearl);color:var(--night)}
 .ava{width:150px;height:150px;border-radius:50%;background:var(--mocha);display:grid;place-items:center;box-shadow:0 0 0 1px var(--gold)}
 .notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
 .notes div{border:1px solid var(--line);padding:22px;font-size:14px;color:var(--mut)}.notes b{color:var(--pearl)}
 @media(max-width:860px){.notes{grid-template-columns:1fr}}
+
+.fz2{position:relative;container-type:inline-size;margin-top:30px;border-radius:inherit;overflow:hidden}
+.fz2>img{width:100%;aspect-ratio:1744/1518;object-fit:cover;display:block}
+.fz2>span{position:absolute;left:12px;top:12px;font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(255,252,246,.9);color:#3A2F24}
+.fp{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 1.2cqw 2.4cqw;color:var(--fc,#2B2B2B)}
+.fp>*:not(.fst):not(.fx){mix-blend-mode:multiply}
+.fp .t{font:400 1.75cqw/1.12 var(--serif)}.fp .t em,.fp .t span{font-style:italic;color:var(--fa,#9C7438)}
+.fp .n{font:500 1.7cqw/1 var(--serif);letter-spacing:.14em}
+.fp .s{font:600 .55cqw/1.45 var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;margin-top:.6cqw;opacity:.85}
+.fp .ln{width:4cqw;height:1px;background:currentColor;opacity:.5;margin:.9cqw 0}
+.fp ul{list-style:none;padding:0;margin:.9cqw 0 0;font:500 .74cqw/2 var(--sans);text-align:left}.fp li::before{content:"✦  ";color:var(--fa,#9C7438)}
+.fp .off{font:400 2.6cqw/1 var(--serif);margin-top:.9cqw;padding:.25cqw 1.2cqw;border-radius:99px;box-shadow:inset 0 0 0 .1cqw var(--fa,#9C7438)}
+.fp .qr{width:3.2cqw;height:3.2cqw;margin:.8cqw 0 .3cqw;background:conic-gradient(#1E1D1B 0 25%,#fff 0 50%,#1E1D1B 0 75%,#fff 0) 0 0/.8cqw .8cqw;border:.25cqw solid #fff;outline:.07cqw solid #1E1D1B;mix-blend-mode:normal!important}
+.fp .sp{width:1.6cqw;height:1.6cqw;background:var(--fa,#B8904F);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);margin-bottom:.8cqw}
+.fp .ic{width:6cqw;height:6cqw;margin-bottom:.8cqw;mix-blend-mode:normal!important;filter:drop-shadow(0 0 .4cqw rgba(255,230,170,.8))}
+.fp .face{position:absolute;inset:0 0 0 0;background:var(--face) 78% 25%/cover;-webkit-mask:linear-gradient(180deg,#000 55%,transparent 92%);mask:linear-gradient(180deg,#000 55%,transparent 92%);mix-blend-mode:normal!important;opacity:.95}
+.fst{position:absolute;left:0;right:0;bottom:0;min-height:1.9cqw;display:flex;align-items:center;justify-content:center;background:var(--fsb,#2B2B2B);color:var(--fsc,#F5F0E8);font:600 .42cqw/1.25 var(--sans);letter-spacing:.05em;text-transform:uppercase;font-style:normal;padding:.2cqw .5cqw}
 </style>
 </head>
 <body>
@@ -138,6 +165,7 @@ h3{font:500 12px var(--sans);letter-spacing:.22em;text-transform:uppercase;margi
     </div>
     <div class="labels"><div><b>Окно 1 · знак</b>Печать, имя, кириллица</div><div><b>Окно 2 · обещание</b>Ритуал, а не конвейер</div><div><b>Дверь</b>Печать + табличка по закону</div><div><b>Окно 3 · действие</b>QR на запись</div></div>
   </div></div>
+  <div class="fz2" style="--fc:#2E2318;--fa:#8A6630;--fsb:#1E1D1B"><img src="img/fac2.webp" alt="Фасад клиники с витринами «Волны сияния»" loading="lazy"><div class="fp" style="left:19.6%;width:17.3%;top:34.92%;height:38.31%;"><svg class="ic" style="color:#8A6630"><use href="#seal"/></svg><div class="t" style="font-size:2.2cqw"><span style="color:inherit">Soi</span> <span>É</span><span style="color:inherit">clat</span></div><i class="s">суа экла · клиника<br>естественной эстетики</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:39.2%;width:17.3%;top:41.69%;height:32.93%;"><div class="t" style="font-style:italic">Ваш ритуал<br><span>заботы</span> о коже</div><i class="s">консультация · диагностика · уход</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:57.2%;width:15.0%;top:41.69%;height:32.93%;"><div class="t" style="font-style:italic">Сияние —<br><span>изнутри</span></div><i class="s">клиника естественной<br>эстетики</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:73.2%;width:15.0%;top:41.69%;height:32.93%;"><div class="t" style="font-style:italic">Начнём<br><span>с разговора</span></div><i class="qr"></i><i class="s">запись к врачу<br>+7 (8452) __-__-__</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:89.0%;width:11.0%;top:41.69%;height:32.93%;"><em class="fst">Имеются противопоказания</em></div><span>Ваше здание · витрины по макету «Ритуал»</span></div>
 </div></section>
 
 <section class="sec" style="border:0"><div class="w">

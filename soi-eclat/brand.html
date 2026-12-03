@@ -80,6 +80,23 @@ h3{font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin
 .card .wm{font-size:26px}
 .ig{width:150px;height:150px;border-radius:50%;background:var(--gr);display:flex;align-items:center;justify-content:center}
 .ig svg{width:64px}
+
+.fz2{position:relative;container-type:inline-size;margin-top:30px;border-radius:inherit;overflow:hidden}
+.fz2>img{width:100%;aspect-ratio:1744/1518;object-fit:cover;display:block}
+.fz2>span{position:absolute;left:12px;top:12px;font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(255,252,246,.9);color:#3A2F24}
+.fp{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 1.2cqw 2.4cqw;color:var(--fc,#2B2B2B)}
+.fp>*:not(.fst):not(.fx){mix-blend-mode:multiply}
+.fp .t{font:400 1.75cqw/1.12 var(--serif)}.fp .t em,.fp .t span{font-style:italic;color:var(--fa,#9C7438)}
+.fp .n{font:500 1.7cqw/1 var(--serif);letter-spacing:.14em}
+.fp .s{font:600 .55cqw/1.45 var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;margin-top:.6cqw;opacity:.85}
+.fp .ln{width:4cqw;height:1px;background:currentColor;opacity:.5;margin:.9cqw 0}
+.fp ul{list-style:none;padding:0;margin:.9cqw 0 0;font:500 .74cqw/2 var(--sans);text-align:left}.fp li::before{content:"✦  ";color:var(--fa,#9C7438)}
+.fp .off{font:400 2.6cqw/1 var(--serif);margin-top:.9cqw;padding:.25cqw 1.2cqw;border-radius:99px;box-shadow:inset 0 0 0 .1cqw var(--fa,#9C7438)}
+.fp .qr{width:3.2cqw;height:3.2cqw;margin:.8cqw 0 .3cqw;background:conic-gradient(#1E1D1B 0 25%,#fff 0 50%,#1E1D1B 0 75%,#fff 0) 0 0/.8cqw .8cqw;border:.25cqw solid #fff;outline:.07cqw solid #1E1D1B;mix-blend-mode:normal!important}
+.fp .sp{width:1.6cqw;height:1.6cqw;background:var(--fa,#B8904F);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);margin-bottom:.8cqw}
+.fp .ic{width:6cqw;height:6cqw;margin-bottom:.8cqw;mix-blend-mode:normal!important;filter:drop-shadow(0 0 .4cqw rgba(255,230,170,.8))}
+.fp .face{position:absolute;inset:0 0 0 0;background:var(--face) 78% 25%/cover;-webkit-mask:linear-gradient(180deg,#000 55%,transparent 92%);mask:linear-gradient(180deg,#000 55%,transparent 92%);mix-blend-mode:normal!important;opacity:.95}
+.fst{position:absolute;left:0;right:0;bottom:0;min-height:1.9cqw;display:flex;align-items:center;justify-content:center;background:var(--fsb,#2B2B2B);color:var(--fsc,#F5F0E8);font:600 .42cqw/1.25 var(--sans);letter-spacing:.05em;text-transform:uppercase;font-style:normal;padding:.2cqw .5cqw}
 </style>
 </head>
 <body>
@@ -145,7 +162,7 @@ h3{font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;margin
     <div><b>Русский язык.</b> С 01.03.2026 латиница на вывеске — только для зарегистрированного товарного знака. До регистрации рядом всегда «Суа Экла».</div>
     <div><b>Свет.</b> Вечером — тёплая подсветка 3000 K по контуру арок. До печати проверить дизайн-код Саратова: оклейку витрин могут требовать согласовать.</div>
   </div>
-  <div class="photo"><img src="img/facade.webp" alt="Визуализация вечернего фасада" loading="lazy"><span>Визуализация настроения · нейросеть</span></div>
+  <div class="fz2" style="--fc:#2B2B2B;--fa:#A8874A"><img src="img/fac1.webp" alt="Фасад клиники с витринами «Окна света»" loading="lazy"><div class="fp" style="left:19.6%;width:17.3%;top:34.92%;height:32.62%;padding-top:4cqw"><i class="sp fx"></i><b class="n">SOI ÉCLAT</b><i class="s">суа экла</i><i class="ln"></i><i class="s">клиника естественной эстетики</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:39.2%;width:17.3%;top:42.15%;height:25.85%;padding-top:3cqw"><div class="t">Красота,<br>которая <em>не&nbsp;играет</em><br>роль</div><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:57.2%;width:15.0%;top:42.15%;height:25.85%;padding-top:3cqw"><div class="t">Здоровая кожа —<br><em>главный тренд</em></div><i class="s">диагностика · лечение<br>профилактика</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:73.2%;width:15.0%;top:42.15%;height:25.85%;padding-top:3cqw"><div class="t">Начните<br>с <em>консультации</em><br>врача</div><i class="qr"></i><i class="s">+7 (8452) __-__-__</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:89.0%;width:11.0%;top:42.15%;height:25.85%;"><em class="fst">Имеются противопоказания</em></div><span>Ваше здание · витрины по макету «Свет»</span></div>
 </div></section>
 
 <section class="sec" style="border:0"><div class="w">

@@ -42,7 +42,17 @@ h3{font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;margi
 .sw{height:190px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12.5px;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line)}
 .sw b{font:500 24px var(--serif)}
 .photo{position:relative;margin-top:30px;border-radius:22px;overflow:hidden}.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.photo span{position:absolute;left:14px;top:14px;background:rgba(255,252,246,.9);font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.photo>span{position:absolute;left:14px;top:14px;background:rgba(255,252,246,.9);font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.fz{container-type:inline-size}
+.fw{position:absolute;top:39.6%;height:34.8%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#3E2F1E;padding-bottom:3cqw;mix-blend-mode:multiply}
+.fm{width:6.5cqw;height:6.5cqw;margin-bottom:1cqw}
+.fn{font:500 1.9cqw/1 var(--serif);letter-spacing:.14em}
+.fs{font:600 .62cqw/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;font-style:normal;margin-top:.5cqw;opacity:.85}
+.fl{list-style:none;padding:0;margin:1.2cqw 0 0;font:500 .95cqw/2 var(--sans);letter-spacing:.04em}.fl li::before{content:"✦  ";color:#9C7438}
+.fo{font:400 3.4cqw/1 var(--serif);margin-top:1cqw;padding:.3cqw 1.4cqw;border-radius:99px;box-shadow:inset 0 0 0 .12cqw #9C7438}
+.fst{position:absolute;left:0;right:0;bottom:0;height:2.2cqw;display:flex;align-items:center;justify-content:center;background:#2E241A;color:#F3DDA6;font:600 .5cqw/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;font-style:normal;padding:0 .6cqw;mix-blend-mode:normal}
+.fw:has(.fst){mix-blend-mode:normal}
+.fw>*:not(.fst){mix-blend-mode:multiply}.fw>.fm{mix-blend-mode:normal;filter:drop-shadow(0 0 .6cqw rgba(255,226,160,.9)) brightness(.8) saturate(1.3)}
 .doorm{position:absolute;left:63.5%;top:54.7%;width:8.6%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#2a2016 0 62%,transparent 64%)}
 .doorm svg{width:100%;height:100%}
 /* витрины */
@@ -66,6 +76,23 @@ h3{font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;margi
 .labels{display:grid;grid-template-columns:.8fr 1.1fr .55fr 1.1fr;gap:10px;margin-top:12px;font-size:12px;color:var(--mut)}.labels b{display:block;color:var(--ink);font-weight:600}
 .card{aspect-ratio:85/55;width:100%;max-width:330px;border-radius:6px;background:linear-gradient(150deg,#FFFDF8,#F1E6D4);box-shadow:0 24px 50px -24px rgba(120,90,40,.6);display:flex;align-items:center;justify-content:center;gap:16px}
 .card.dk{background:radial-gradient(ellipse at 30% 20%,#4B3C2B,#241C15)}
+
+.fz2{position:relative;container-type:inline-size;margin-top:30px;border-radius:inherit;overflow:hidden}
+.fz2>img{width:100%;aspect-ratio:1744/1518;object-fit:cover;display:block}
+.fz2>span{position:absolute;left:12px;top:12px;font:600 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(255,252,246,.9);color:#3A2F24}
+.fp{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 1.2cqw 2.4cqw;color:var(--fc,#2B2B2B)}
+.fp>*:not(.fst):not(.fx){mix-blend-mode:multiply}
+.fp .t{font:400 1.75cqw/1.12 var(--serif)}.fp .t em,.fp .t span{font-style:italic;color:var(--fa,#9C7438)}
+.fp .n{font:500 1.7cqw/1 var(--serif);letter-spacing:.14em}
+.fp .s{font:600 .55cqw/1.45 var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;margin-top:.6cqw;opacity:.85}
+.fp .ln{width:4cqw;height:1px;background:currentColor;opacity:.5;margin:.9cqw 0}
+.fp ul{list-style:none;padding:0;margin:.9cqw 0 0;font:500 .74cqw/2 var(--sans);text-align:left}.fp li::before{content:"✦  ";color:var(--fa,#9C7438)}
+.fp .off{font:400 2.6cqw/1 var(--serif);margin-top:.9cqw;padding:.25cqw 1.2cqw;border-radius:99px;box-shadow:inset 0 0 0 .1cqw var(--fa,#9C7438)}
+.fp .qr{width:3.2cqw;height:3.2cqw;margin:.8cqw 0 .3cqw;background:conic-gradient(#1E1D1B 0 25%,#fff 0 50%,#1E1D1B 0 75%,#fff 0) 0 0/.8cqw .8cqw;border:.25cqw solid #fff;outline:.07cqw solid #1E1D1B;mix-blend-mode:normal!important}
+.fp .sp{width:1.6cqw;height:1.6cqw;background:var(--fa,#B8904F);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);margin-bottom:.8cqw}
+.fp .ic{width:6cqw;height:6cqw;margin-bottom:.8cqw;mix-blend-mode:normal!important;filter:drop-shadow(0 0 .4cqw rgba(255,230,170,.8))}
+.fp .face{position:absolute;inset:0 0 0 0;background:var(--face) 78% 25%/cover;-webkit-mask:linear-gradient(180deg,#000 55%,transparent 92%);mask:linear-gradient(180deg,#000 55%,transparent 92%);mix-blend-mode:normal!important;opacity:.95}
+.fst{position:absolute;left:0;right:0;bottom:0;min-height:1.9cqw;display:flex;align-items:center;justify-content:center;background:var(--fsb,#2B2B2B);color:var(--fsc,#F5F0E8);font:600 .42cqw/1.25 var(--sans);letter-spacing:.05em;text-transform:uppercase;font-style:normal;padding:.2cqw .5cqw}
 </style>
 </head>
 <body>
@@ -135,7 +162,7 @@ h3{font:600 11px var(--sans);letter-spacing:.22em;text-transform:uppercase;margi
     </div>
     <div class="labels"><div><b>Окно 1 · знак</b>Монограмма + кириллица</div><div><b>Окно 2 · направления</b>Как у вас, 4 пункта</div><div><b>Дверь</b>Монограмма с подсветкой + табличка</div><div><b>Окно 3 · акция</b>Лицо — своя съёмка</div></div>
   </div></div>
-  <div class="photo"><img src="img/b3-facade.webp" alt="Визуализация фасада вечером" loading="lazy"><div class="doorm"><svg><use href="#se"/></svg></div><span>Визуализация настроения · нейросеть · плашки на окнах добавляются при печати</span></div>
+  <div class="fz2" style="--fc:#3E2F1E;--fa:#9C7438;--fsb:#3A2F24;--fsc:#F3DDA6;--face:url(img/d-hero.webp)"><img src="img/fac3.webp" alt="Фасад клиники в стиле «Люкс»" loading="lazy"><div class="fp" style="left:19.6%;width:17.3%;top:35.23%;height:37.54%;padding-bottom:8cqw"><svg class="ic"><use href="#se"/></svg><b class="n">SOI ÉCLAT</b><i class="ln"></i><i class="s">клиника<br>естественной эстетики</i><i class="s" style="opacity:.65">суа экла</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:39.2%;width:17.3%;top:41.69%;height:32.62%;padding-bottom:7cqw"><b class="n" style="font-size:1.25cqw;line-height:1.25">ЭСТЕТИЧЕСКАЯ<br>КОСМЕТОЛОГИЯ</b><ul><li>Инъекционные процедуры</li><li>Аппаратная косметология</li><li>Уходовые программы</li><li>Лечение кожи</li></ul><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:57.2%;width:15.0%;top:41.69%;height:32.62%;padding-bottom:7cqw"><b class="n" style="font-size:1.35cqw;line-height:1.2">СИЯЮЩАЯ<br>КОЖА</b><i class="s">как вдохновение</i><b class="off">−15%</b><i class="s">на первую процедуру*</i><em class="fst">Имеются противопоказания. Необходима консультация специалиста · *условия у администратора</em></div><div class="fp" style="left:73.2%;width:15.0%;top:41.69%;height:32.62%;"><i class="face fx"></i><em class="fst">Имеются противопоказания. Необходима консультация специалиста</em></div><div class="fp" style="left:89.0%;width:11.0%;top:41.69%;height:32.62%;"><em class="fst">Имеются противопоказания</em></div><span>Ваше здание · витрины по вашему макету</span></div>
 </div></section>
 
 <section class="sec" style="border:0"><div class="w">
