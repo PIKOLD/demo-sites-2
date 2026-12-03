@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Soi Éclat — клиника естественной эстетики · концепция «Свет»</title>
+<title>Soi Éclat (Суа Экла) — клиника естественной эстетики в Саратове · концепция «Свет»</title>
 <meta name="description" content="Демо-концепт сайта клиники естественной эстетики Soi Éclat, Саратов.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -142,15 +142,68 @@ h2{font-size:clamp(38px,5.4vw,76px)}
 .float{position:fixed;right:16px;bottom:16px;z-index:55;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 @media(max-width:600px){.hero__bg::after{background:linear-gradient(180deg,rgba(245,240,232,.15) 0%,rgba(245,240,232,.7) 24%,rgba(245,240,232,.9) 42%,rgba(245,240,232,.92) 100%)}.hero__bg img{object-position:72% 20%}.hero__meta,.logo small{display:none}.hero{align-items:flex-end;padding-bottom:90px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.split span{opacity:1;transform:none}}
+:root{--k-bg:var(--iv);--k-card:var(--pearl);--k-text:var(--gr);--k-mut:var(--mut);--k-acc:var(--gold2);--k-line:var(--line);--k-line2:rgba(43,43,43,.35);--k-btn-bg:var(--gr);--k-btn-fg:var(--iv);--k-serif:var(--serif);--k-r:6px;--k-bar:rgba(245,240,232,.92);--k-bar-fg:var(--gr);}
+/* ---- kit: прайс, доверие, FAQ, контакты, мобильная панель ---- */
+.k-sec{padding:clamp(80px,10vw,140px) 0;background:var(--k-bg);color:var(--k-text)}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.k-head h2{font-family:var(--k-serif);font-weight:300;font-size:clamp(36px,4.6vw,64px);line-height:1.04;margin:16px 0 0}
+.k-head h2 em{font-style:italic;color:var(--k-acc)}
+.k-head p{max-width:44ch;color:var(--k-mut);margin:0}
+.k-ey{font:600 11px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--k-acc)}
+.k-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--k-btn-bg);color:var(--k-btn-fg);font:600 12px var(--sans);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;white-space:nowrap;border:0;transition:opacity .3s}
+.k-btn:hover{opacity:.85}
+.k-btn--o{background:transparent;color:var(--k-text);box-shadow:inset 0 0 0 1px var(--k-line2)}
+.k-price{border-top:1px solid var(--k-line2)}
+.k-pr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--k-line)}
+.k-pr b{display:block;font-weight:500;font-size:16.5px}.k-pr small{color:var(--k-mut);font-size:13px}
+.k-pr span{font-family:var(--k-serif);font-size:24px;white-space:nowrap}
+.k-note{margin-top:18px;font-size:13px;color:var(--k-mut)}
+@media(max-width:640px){.k-pr{grid-template-columns:1fr auto}.k-pr .k-btn{grid-column:1/-1;justify-self:start}}
+.k-trust{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px}
+.k-card{background:var(--k-card);border-radius:var(--k-r);padding:30px;box-shadow:inset 0 0 0 1px var(--k-line)}
+.k-card .n{font-family:var(--k-serif);font-size:56px;line-height:1;color:var(--k-acc)}
+.k-card h3{font-family:var(--k-serif);font-weight:400;font-size:26px;margin:12px 0 8px}.k-card p{margin:0;font-size:14.5px;color:var(--k-mut)}
+.k-widget{grid-column:1/-1;min-height:220px;border-radius:var(--k-r);display:grid;place-items:center;text-align:center;padding:30px;background:repeating-linear-gradient(135deg,transparent 0 14px,var(--k-line) 14px 15px);box-shadow:inset 0 0 0 1px var(--k-line2);color:var(--k-mut);font-size:14px}
+.k-widget b{display:block;color:var(--k-text);font-family:var(--k-serif);font-weight:400;font-size:26px;margin-bottom:6px}
+@media(max-width:860px){.k-trust{grid-template-columns:1fr}}
+.k-faq{max-width:880px}
+.k-faq details{border-bottom:1px solid var(--k-line);padding:22px 0}
+.k-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:var(--k-serif);font-size:clamp(21px,2.1vw,28px);line-height:1.25}
+.k-faq summary::-webkit-details-marker{display:none}
+.k-faq summary::after{content:"+";color:var(--k-acc);transition:transform .4s}.k-faq details[open] summary::after{transform:rotate(45deg)}
+.k-faq p{margin:12px 0 0;color:var(--k-mut);max-width:64ch}
+.k-cont{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}
+.k-cont dl{margin:0;display:grid;gap:18px}
+.k-cont dt{font:600 10.5px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--k-acc);margin-bottom:4px}.k-cont dd{margin:0;font-size:16px}
+.k-msg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.k-map{min-height:340px;border-radius:var(--k-r);display:grid;place-items:center;text-align:center;color:var(--k-mut);font-size:14px;padding:30px;background:radial-gradient(circle at 50% 50%,var(--k-card) 0 30%,transparent 31%),repeating-linear-gradient(0deg,transparent 0 38px,var(--k-line) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,var(--k-line) 38px 39px);box-shadow:inset 0 0 0 1px var(--k-line2)}
+.k-map b{display:block;color:var(--k-text);font-family:var(--k-serif);font-weight:400;font-size:24px}
+@media(max-width:860px){.k-cont{grid-template-columns:1fr}}
+.k-doc{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:center}
+.k-doc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--k-r)}
+.k-doc dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;margin:24px 0 0;font-size:15px}.k-doc dt{color:var(--k-mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding-top:2px}.k-doc dd{margin:0}
+@media(max-width:860px){.k-doc{grid-template-columns:1fr}.k-doc dl{grid-template-columns:1fr;gap:4px}}
+.k-tel{font:500 14px var(--sans);text-decoration:none;white-space:nowrap;letter-spacing:.02em}
+@media(max-width:1100px){.k-tel{display:none}}
+.mbar{display:none}
+@media(max-width:700px){
+ .mbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:6px;position:fixed;left:8px;right:8px;bottom:8px;z-index:80;padding:6px;border-radius:18px;background:var(--k-bar);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+ .mbar a{min-height:48px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:13px;font:600 12.5px var(--sans);text-decoration:none;color:var(--k-bar-fg)}
+ .mbar a:last-child{background:var(--k-btn-bg);color:var(--k-btn-fg)}
+ .float{display:none!important}.demo{bottom:auto!important;top:auto;left:auto!important;right:8px;bottom:76px!important}
+ body{padding-bottom:70px}
+}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "Soi Éclat — клиника естественной эстетики", "alternateName": ["Суа Экла", "Soi Eclat"], "address": {"@type": "PostalAddress", "addressLocality": "Саратов", "streetAddress": "…"}, "telephone": "+7 (8452) …", "medicalSpecialty": "Dermatology", "isAcceptingNewPatients": true}</script>
+
 </head>
 <body>
 <div class="demo">Демо-концепт · «Свет»</div>
 
 <header class="hdr" id="hdr"><div class="w">
   <a class="logo" href="#top"><b>SOI <i>É</i>CLAT</b><small>суа экла · клиника естественной эстетики</small></a>
-  <nav class="nav"><a href="#approach">Подход</a><a href="#proc">Процедуры</a><a href="#doctors">Врачи</a><a href="#docs">Документы</a><a href="#faq">Вопросы</a></nav>
-  <a class="btn" href="#book">Записаться</a>
+  <nav class="nav"><a href="#approach">Подход</a><a href="#proc">Процедуры</a><a href="#doctors">Врачи</a><a href="#docs">Документы</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a></nav>
+  <span style="display:flex;align-items:center;gap:22px"><a class="k-tel" href="#contacts">+7 (8452) __-__-__</a><a class="btn" href="#book">Записаться</a></span>
 </div></header>
 
 <main id="top">
@@ -246,6 +299,21 @@ h2{font-size:clamp(38px,5.4vw,76px)}
   </div>
 </div></section>
 
+
+<section class="k-sec" id="prices"><div class="w">
+  <div class="k-head"><div><span class="k-ey">Цены</span><h2>Стоимость — <em>заранее</em></h2></div><p>Основные услуги и цены «от». Точную стоимость курса врач назовёт после консультации и согласует с вами письменно.</p></div>
+  <div class="k-price"><div class="k-pr"><div><b>Консультация врача-косметолога</b><small>Осмотр, план, смета — 30–40 минут</small></div><span>— ₽</span><a class="k-btn" href="#book">Записаться</a></div><div class="k-pr"><div><b>Биоревитализация, лицо</b><small>1 процедура</small></div><span>от — ₽</span><a class="k-btn" href="#book">Записаться</a></div><div class="k-pr"><div><b>Ботулинотерапия, 1 зона</b><small>Препарат и доза — после консультации</small></div><span>от — ₽</span><a class="k-btn" href="#book">Записаться</a></div><div class="k-pr"><div><b>Программа лечения акне</b><small>Курс по плану врача</small></div><span>от — ₽</span><a class="k-btn" href="#book">Записаться</a></div><div class="k-pr"><div><b>Skin Fitness 25+</b><small>Профилактическая программа</small></div><span>от — ₽</span><a class="k-btn" href="#book">Записаться</a></div></div>
+  <p class="k-note">Цены заполнит клиника. <a href="#docs">Полный прайс-лист платных медицинских услуг →</a></p>
+</div></section>
+<section class="k-sec" id="trust"><div class="w">
+  <div class="k-head"><div><span class="k-ey">Доверие</span><h2>Нам доверяют <em>с 2020 года</em></h2></div><p>Клиника вырастает из косметологического кабинета, который работает в Саратове с 2020 года, — с той же командой и теми же пациентами.</p></div>
+  <div class="k-trust">
+    <div class="k-card"><div class="n">2020</div><h3>Опыт команды</h3><p>Шесть лет работы с кожей пациентов Саратова. Теперь — в формате медицинской клиники с лицензией.</p></div>
+    <div class="k-card"><div class="n">★ —</div><h3>Рейтинг на картах</h3><p>Оценка и число отзывов подтягиваются с Яндекс Карт и 2ГИС автоматически — их нельзя «нарисовать».</p></div>
+    <div class="k-card"><div class="n">100%</div><h3>Консультация первой</h3><p>Ни одна процедура без осмотра врача и обсуждения противопоказаний.</p></div>
+    <div class="k-widget"><div><b>Живые отзывы с Яндекс Карт</b>Здесь будет официальный виджет отзывов. Фото «до/после» не публикуем — так требует закон о рекламе медуслуг; результаты врач покажет на консультации.</div></div>
+  </div>
+</div></section>
 <section class="sec book" id="book"><div class="book__bg"><img src="../img/silk.webp" alt="" loading="lazy"></div><div class="w">
   <p class="ey rv">Запись</p>
   <h2 class="rv" style="margin-top:20px">Начните с консультации</h2>
@@ -257,7 +325,23 @@ h2{font-size:clamp(38px,5.4vw,76px)}
     <label class="agree"><input type="checkbox" required> <span>Я даю <a href="#">согласие на обработку персональных данных</a> и ознакомлен(а) с <a href="#">политикой конфиденциальности</a>. Не указывайте в форме сведения о здоровье — их обсудим на консультации.</span></label>
   </form>
 </div></section>
+
+<section class="k-sec" id="contacts"><div class="w">
+  <div class="k-head"><div><span class="k-ey">Контакты</span><h2>Как нас <em>найти</em></h2></div></div>
+  <div class="k-cont">
+    <div class="k-card"><dl>
+      <div><dt>Адрес</dt><dd>Саратов, улица …, дом … (вход с улицы, отдельная дверь)</dd></div>
+      <div><dt>Режим работы</dt><dd>Пн–Сб 10:00–20:00, Вс — по записи (пример)</dd></div>
+      <div><dt>Телефон</dt><dd><a href="#contacts" style="text-decoration:none;font-size:22px">+7 (8452) __-__-__</a></dd></div>
+      <div><dt>Парковка</dt><dd>Бесплатная у входа (уточнить)</dd></div>
+    </dl>
+    <div class="k-msg"><a class="k-btn" href="#book">Записаться</a><a class="k-btn k-btn--o" href="#contacts">Telegram</a><a class="k-btn k-btn--o" href="#contacts">ВКонтакте</a><a class="k-btn k-btn--o" href="#contacts">MAX</a></div></div>
+    <div class="k-map"><div><b>Яндекс Карта</b>Здесь будет карта с точкой клиники и кнопкой «Построить маршрут»</div></div>
+  </div>
+</div></section>
 </main>
+<nav class="mbar" aria-label="Быстрая связь"><a href="#contacts">Позвонить</a><a href="#contacts">Telegram</a><a href="#book">Записаться</a></nav>
+
 <div class="warn">Имеются противопоказания. Необходима консультация специалиста</div>
 
 <footer class="ftr"><div class="w">
